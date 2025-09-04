@@ -1,319 +1,100 @@
-# Sistema de Gestão para Igrejas (ERP)
+# Church Mobile - Sistema de Gestão para Igrejas
 
-Um sistema abrangente de gestão para igrejas desenvolvido com Next.js, projetado especificamente para igrejas evangélicas gerenciarem todas as suas operações de forma eficiente.
+Desenvolvido por Codnodo Studio
 
-## 🕍 Sobre o Projeto
+Aplicativo mobile para gestão de igrejas evangélicas, desenvolvido em React Native para iOS e Android.
 
-Este Sistema de Gestão para Igrejas (ERP) é uma solução completa para igrejas evangélicas gerenciarem membros, eventos, finanças, ministérios e muito mais. O sistema oferece uma interface intuitiva com todas as ferramentas essenciais necessárias para agilizar a administração da igreja.
+## Funcionalidades
 
-### Principais Recursos:
-- Gestão de banco de dados de membros
-- Planejamento de eventos e controle de frequência
-- Gestão financeira (dízimos, ofertas, despesas)
-- Organização de ministérios e grupos pequenos
-- Gerenciamento de mídia e conteúdo
+- Dashboard com visão geral da igreja
+- Gerenciamento de membros
+- Controle de eventos
+- Gestão financeira
+- Administração de grupos e ministérios
 - Coordenação de voluntários
-- Tratamento de pedidos de oração
-- Gestão de campanhas
-- Controle de inventário
-- Gestão de conformidade
-- Relatórios detalhados
-- Controle de acesso de usuários
-- Calendário de eventos
-- Controle de doações
-- Configurações personalizáveis
+- Registro de doações
+- Pedidos de oração
+- Biblioteca de mídias
+- Relatórios e estatísticas
+- Configurações personalizadas
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias
 
-- [Next.js 15](https://nextjs.org/) - Framework React com App Router
-- [TypeScript](https://www.typescriptlang.org/) - JavaScript tipado
-- [Tailwind CSS](https://tailwindcss.com/) - Framework CSS utilitário
-- [shadcn/ui](https://ui.shadcn.com/) - Biblioteca de componentes reutilizáveis
-- [Lucide React](https://lucide.dev/) - Ícones bonitos
-- [Framer Motion](https://www.framer.com/motion/) - Biblioteca de animações
-- [Recharts](https://recharts.org/) - Biblioteca de gráficos
-- [next-themes](https://github.com/pacocoursey/next-themes) - Alternância de temas
+- React Native
+- Expo
+- TypeScript
+- React Navigation (Bottom Tabs)
+- AsyncStorage para armazenamento local
 
-## 🚀 Começando
+## Instalação
 
-### Pré-requisitos
-
-- Node.js 18.x ou superior
-- npm, yarn, ou pnpm
-
-### Instalação
-
-1. Clone o repositório:
-```bash
-git clone https://github.com/JhonasMartins/churchERP.git
-cd churchERP
-```
-
+1. Clone o repositório
 2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+## Executando o aplicativo
+
+### Para iOS
 ```bash
-npm install
-# ou
-yarn install
-# ou
-pnpm install
+npm run ios
 ```
 
-3. Execute o servidor de desenvolvimento:
+### Para Android
 ```bash
-npm run dev
-# ou
-yarn dev
-# ou
-pnpm dev
+npm run android
 ```
 
-4. Abra [http://localhost:3000](http://localhost:3000) no seu navegador para visualizar o resultado.
-
-### Construindo para Produção
-
+### Para Web
 ```bash
-npm run build
-# ou
-yarn build
-# ou
-pnpm build
+npm run web
 ```
 
-### Implantação
-
-A maneira mais fácil de implantar seu aplicativo Next.js é usar a [Plataforma Vercel](https://vercel.com/new) dos criadores do Next.js.
-
-Confira a [documentação de implantação do Next.js](https://nextjs.org/docs/app/building-your-application/deploying) para mais detalhes.
-
-## 📋 Módulos do Sistema
-
-### 1. Painel de Controle
-Visão geral de todas as atividades da igreja com métricas principais e atualizações recentes.
-
-### 2. Gestão de Membros
-- Banco de dados de membros com informações de contato
-- Controle de status (ativo, inativo)
-- Perfis de membros e histórico
-- Informações detalhadas de membros com registros de frequência e financeiros
-
-### 3. Grupos e Grupos Pequenos
-- Gestão de grupos pequenos
-- Atribuição de membros a grupos
-- Líderes e coordenadores de grupos
-- Horários de reuniões e locais
-
-### 4. Calendário de Eventos
-- Agendamento e gestão de eventos
-- Detalhes e descrições de eventos
-- Registro de participantes
-- Visualização em calendário com planejamento mensal
-
-### 5. Controle de Frequência
-- Registros de frequência para eventos
-- Controle de participação de membros
-- Registro de visitantes
-- Relatórios de frequência
-
-### 6. Gestão Financeira
-- Controle de receitas (dízimos, ofertas, doações)
-- Gestão de despesas
-- Relatórios financeiros e resumos
-- Controle de doações e contribuições
-
-### 7. Ministérios
-- Organização e gestão de ministérios
-- Líderes e membros de ministérios
-- Atividades e eventos dos ministérios
-- Coordenação de departamentos
-
-### 8. Biblioteca de Mídia
-- Armazenamento e organização de arquivos de mídia
-- Gestão de vídeos, áudios e documentos
-- Arquivo de sermões
-- Compartilhamento de conteúdo
-
-### 9. Gestão de Usuários
-- Contas de usuários do sistema
-- Controle de acesso baseado em funções
-- Gestão de permissões de usuários
-- Configurações de administrador
-
-### 10. Campanhas
-- Campanhas de arrecadação
-- Coletas especiais
-- Controle de progresso
-- Gestão de metas
-
-### 11. Voluntários
-- Banco de dados de voluntários
-- Controle de habilidades
-- Gestão de disponibilidade
-- Agendamento de voluntários
-
-### 12. Pedidos de Oração
-- Envio e gestão de pedidos de oração
-- Controle de atendimento de pedidos
-- Coordenação do ministério de oração
-- Comunicação da cadeia de oração
-
-### 13. Depoimentos
-- Depoimentos e histórias de membros
-- Fluxo de aprovação de depoimentos
-- Opções de compartilhamento público
-- Galeria de inspiração
-
-### 14. Classes e Cursos
-- Gestão de programas educacionais
-- Agendamento de aulas
-- Matrícula de estudantes
-- Controle de currículo
-
-### 15. Inventário
-- Controle de ativos da igreja
-- Gestão de equipamentos
-- Níveis de estoque e alertas de reposição
-- Manutenção de ativos
-
-### 16. Fornecedores
-- Banco de dados de fornecedores
-- Gestão de prestadores de serviço
-- Controle de contratos
-- Avaliação de fornecedores
-
-### 17. Ativos
-- Gestão de propriedades da igreja
-- Avaliação de ativos
-- Controle de depreciação
-- Gestão de instalações
-
-### 18. Planejamento
-- Ferramentas de planejamento estratégico
-- Gestão de projetos
-- Controle de metas
-- Visualização de cronogramas
-
-### 19. Conformidade
-- Controle de requisitos legais
-- Gestão de documentos
-- Lembretes de renovação
-- Adesão a regulamentações
-
-### 20. Relatórios
-- Relatórios financeiros
-- Análises de membresia
-- Resumos de frequência
-- Geração de relatórios personalizados
-- Visualização de dados com gráficos
-
-### 21. Configurações
-- Configuração de informações da igreja
-- Preferências do sistema
-- Configurações de notificação
-- Personalização de temas
-- Configuração de segurança
-
-### 22. Doações
-- Gestão de dízimos e ofertas
-- Controle de doações
-- Suporte a métodos de pagamento
-- Geração de recibos
-
-### 23. Calendário
-- Calendário mensal de eventos
-- Agendamento de eventos
-- Navegação por datas
-- Categorização de eventos
-
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
-src/
-├── app/                 # Páginas do roteador do Next.js
-│   ├── members/         # Gestão de membros
-│   │   ├── [id]/        # Páginas de perfil de membros
-│   │   │   └── profile/ # Perfil detalhado do membro
-│   │   └── page.tsx     # Lista de membros
-│   ├── groups/          # Grupos pequenos
-│   │   └── page.tsx     # Gestão de grupos
-│   ├── events/          # Calendário de eventos
-│   │   └── page.tsx     # Gestão de eventos
-│   ├── attendance/      # Controle de frequência
-│   ├── finance/         # Gestão financeira
-│   ├── donations/       # Gestão de doações
-│   │   └── page.tsx     # Controle de doações
-│   ├── ministries/      # Gestão de ministérios
-│   ├── media/           # Biblioteca de mídia
-│   ├── users/           # Gestão de usuários
-│   ├── campaigns/       # Gestão de campanhas
-│   ├── volunteers/      # Coordenação de voluntários
-│   ├── prayer-requests/ # Pedidos de oração
-│   ├── testimonials/    # Depoimentos de membros
-│   ├── classes/         # Classes e cursos
-│   ├── inventory/       # Gestão de inventário
-│   ├── vendors/         # Gestão de fornecedores
-│   ├── assets/          # Controle de ativos
-│   ├── planning/        # Planejamento estratégico
-│   ├── compliance/      # Conformidade legal
-│   ├── reports/         # Sistema de relatórios
-│   │   └── dashboard/   # Painel de relatórios
-│   ├── calendar/        # Gestão de calendário
-│   │   └── page.tsx     # Visualização do calendário
-│   ├── settings/        # Configurações do sistema
-│   │   └── page.tsx     # Configuração de preferências
-│   └── page.tsx         # Painel de controle principal
-├── components/          # Componentes de UI reutilizáveis
-│   ├── layout/          # Componentes de layout
-│   ├── dashboard/       # Componentes do painel
-│   ├── ui/              # Componentes shadcn/ui
-│   └── theme-provider.tsx # Provedor de temas
-└── lib/                 # Funções utilitárias
-    └── utils.ts         # Funções auxiliares
+app/
+  (tabs)/                 # Navegação principal com tabs
+    index.tsx             # Dashboard
+    members/              # Gerenciamento de membros
+      [id].tsx            # Detalhes do membro
+    events/               # Eventos da igreja
+    finance/              # Controle financeiro
+    more/                 # Mais opções
+      groups/             # Grupos e células
+      ministries/         # Ministérios
+      volunteers/         # Voluntários
+      donations/          # Doações
+      prayer-requests/    # Pedidos de oração
+      media/              # Biblioteca de mídias
+      reports/            # Relatórios
+      settings/           # Configurações
+components/               # Componentes reutilizáveis
+constants/                # Cores e configurações
+hooks/                    # Hooks personalizados
 ```
 
-## 🎨 Recursos de UI/UX
+## Telas Implementadas
 
-### Painel Aprimorado
-- Cartões de estatísticas interativas com indicadores de tendência
-- Feed de atividades em tempo real
-- Gráficos de desempenho financeiro
-- Controle de progresso de campanhas
-- Visualização do status dos membros
+1. **Dashboard** - Visão geral com estatísticas e atividades recentes
+2. **Membros** - Lista e gerenciamento de membros da igreja
+3. **Eventos** - Calendário e programação de eventos
+4. **Finanças** - Controle de dízimos, ofertas e despesas
+5. **Mais Opções** - Acesso a funcionalidades adicionais:
+   - Grupos
+   - Ministérios
+   - Voluntários
+   - Doações
+   - Pedidos de Oração
+   - Mídia
+   - Relatórios
+   - Configurações
 
-### Sistema de Design Moderno
-- Suporte a temas claro/escuro
-- Layout responsivo para todos os dispositivos
-- Design de componentes consistente
-- Animações e transições suaves
-- Esquema de cores acessível
+## Desenvolvimento
 
-### Componentes Avançados
-- Calendário interativo com gestão de eventos
-- Perfis detalhados de membros com navegação por abas
-- Painel de relatórios abrangente
-- Tabelas de dados filtráveis e pesquisáveis
-- Componentes de formulário personalizados
+O aplicativo utiliza Expo Router para navegação, permitindo uma experiência de desenvolvimento otimizada com hot reloading.
 
-## 🤝 Contribuindo
+## Contribuição
 
-Contribuições são o que tornam a comunidade de código aberto um lugar incrível para aprender, inspirar e criar. Quaisquer contribuições que você fizer serão **muito apreciadas**.
-
-1. Faça um Fork do Projeto
-2. Crie sua Branch de Recurso (`git checkout -b feature/RecursoIncrivel`)
-3. Faça o Commit de suas Alterações (`git commit -m 'Adiciona algum RecursoIncrivel'`)
-4. Envie para a Branch (`git push origin feature/RecursoIncrivel`)
-5. Abra um Pull Request
-
-## 📄 Licença
-
-Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
-
-## 🙏 Agradecimentos
-
-- [Documentação do Next.js](https://nextjs.org/docs)
-- [shadcn/ui](https://ui.shadcn.com/)
-- [Ícones Lucide](https://lucide.dev/)
-- [Recharts](https://recharts.org/)
-
-## 👨‍💻 Desenvolvido por
-
-**Codnodo Studio**
+Desenvolvido por Codnodo Studio
